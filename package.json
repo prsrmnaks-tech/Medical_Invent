@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "start": "cd parasu && npm.cmd start",
+    "build": "cd parasu && npm.cmd run build"
+  }
+}
